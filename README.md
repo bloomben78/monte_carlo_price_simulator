@@ -15,8 +15,8 @@ The point is not only to produce a VaR number, but to show how far it can be tru
 ## Quick start
 
 ```
-git clone https://github.com/YOUR_USERNAME/fgaiot.git
-cd fgaiot
+git clone https://github.com/bloomben78/monte_carlo_price_simulator.git
+cd monte_carlo_price_simulator
 python -m venv .venv
 .venv\Scripts\activate          # macOS / Linux: source .venv/bin/activate
 pip install -r requirements.txt
